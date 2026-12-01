@@ -23,7 +23,3 @@ A team of AI agents run through `hc`. Run `hc --skill` before you start anyone.
 | 16 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` | high |
 | 17 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
 | 18 | opencode | `opencode` | `opencode-go/step-5` |  |
-| 19 | free | `opencode` | `opencode-go/beam-free` | high |
-| 20 | free | `opencode` | `opencode-go/hy4-flash-free` | high |
-| 21 | free | `opencode` | `opencode-go/iceman-contributor-free` |  |
-| 22 | free | `opencode` | `opencode-go/hungerg-free` |  |
