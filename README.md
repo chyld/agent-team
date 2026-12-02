@@ -24,3 +24,4 @@ A team of AI agents run through `hc`. Run `hc --skill` before you start anyone.
 | 17 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
 | 18 | opencode | `opencode` | `opencode-go/step-5` |  |
 | 19 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
+| 20 | openrouter | `opencode` | `openrouter/z-ai/glm-5.4` | high |
