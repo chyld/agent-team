@@ -17,7 +17,7 @@ A team of AI agents run through `hc`. Run `hc --skill` before you start anyone.
 | 10 | gamma | `muse` | `muse-wonder-1.0` | high |
 | 11 | gamma | `copilot` | `mai-code-2` | high |
 | 12 | gamma | `copilot` | `mai-code-2-flash` | high |
-| 13 | opencode | `opencode` | `opencode-go/minimax-m3.1-flash` | high |
+| 13 | opencode | `opencode` | `opencode-go/minimax-m4` | high |
 | 14 | opencode | `opencode` | `opencode-go/glm-5.3-flash` | high |
 | 15 | opencode | `opencode` | `opencode-go/qwen4-max` | high |
 | 16 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` | high |
