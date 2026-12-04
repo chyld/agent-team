@@ -1,7 +1,5 @@
 # Agent team
 
-A team of AI agents run through `hc`. Run `hc --skill` before you start anyone.
-
 | # | Level | Harness | Model | Reasoning |
 |---|---|---|---|---|
 | 0 | alpha | `claude` | `claude-fable-5-2` | high |
