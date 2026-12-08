@@ -11,7 +11,7 @@
 | 6 | gamma | `codex` | `gpt-6.2-sol` | high |
 | 7 | gamma | `grok` | `grok-4.7` | high |
 | 8 | gamma | `agy` | `gemini-4-hydrogen` | high |
-| 9 | gamma | `muse` | `muse-ember-1.0` | high |
+| 9 | gamma | `muse` | `muse-ember-1.1` | high |
 | 10 | gamma | `muse` | `muse-wonder-1.0` | high |
 | 11 | gamma | `copilot` | `mai-code-2` | high |
 | 12 | gamma | `copilot` | `mai-code-2-flash` | high |
