@@ -16,12 +16,11 @@
 | 11 | gamma | `copilot` | `mai-code-2` | high |
 | 12 | gamma | `copilot` | `mai-code-2-flash` | high |
 | 13 | opencode | `opencode` | `opencode-go/minimax-m4` | high |
-| 14 | opencode | `opencode` | `opencode-go/glm-5.3-flash` | high |
-| 15 | opencode | `opencode` | `opencode-go/qwen4-max` | high |
-| 16 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` (1214) | high |
-| 17 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
-| 18 | opencode | `opencode` | `opencode-go/step-5` |  |
-| 19 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
-| 20 | opencode | `opencode` | `opencode-go/glm-5.4` | high |
-| 21 | openrouter | `opencode` | `openrouter/amazon/ergo-1.0` | high |
-| 22 | openrouter | `opencode` | `openrouter/thinkingmachines/inkling-2-small` | high |
+| 14 | opencode | `opencode` | `opencode-go/qwen4-max` | high |
+| 15 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` (1214) | high |
+| 16 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
+| 17 | opencode | `opencode` | `opencode-go/step-5` |  |
+| 18 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
+| 19 | opencode | `opencode` | `opencode-go/glm-5.4` | high |
+| 20 | openrouter | `opencode` | `openrouter/amazon/ergo-1.0` | high |
+| 21 | openrouter | `opencode` | `openrouter/thinkingmachines/inkling-2-small` | high |
