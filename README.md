@@ -18,7 +18,7 @@
 | 13 | opencode | `opencode` | `opencode-go/minimax-m4` | high |
 | 14 | opencode | `opencode` | `opencode-go/glm-5.3-flash` | high |
 | 15 | opencode | `opencode` | `opencode-go/qwen4-max` | high |
-| 16 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` | high |
+| 16 | opencode | `opencode` | `opencode-go/deepseek-v4.1-flash` (1214) | high |
 | 17 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
 | 18 | opencode | `opencode` | `opencode-go/step-5` |  |
 | 19 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
