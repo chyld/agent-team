@@ -22,5 +22,5 @@
 | 17 | opencode | `opencode` | `opencode-go/step-5` |  |
 | 18 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
 | 19 | opencode | `opencode` | `opencode-go/glm-5.4` | high |
-| 20 | openrouter | `opencode` | `openrouter/amazon/ergo-1.0` | high |
-| 21 | openrouter | `opencode` | `openrouter/thinkingmachines/inkling-2-small` | high |
+| ![20](assets/openrouter/20.svg) | ![openrouter](assets/openrouter/openrouter.svg) | ![opencode](assets/openrouter/opencode.svg) | ![openrouter/amazon/ergo-1.0](assets/openrouter/ergo-1.0.svg) | ![high](assets/openrouter/high.svg) |
+| ![21](assets/openrouter/21.svg) | ![openrouter](assets/openrouter/openrouter.svg) | ![opencode](assets/openrouter/opencode.svg) | ![openrouter/thinkingmachines/inkling-2-small](assets/openrouter/inkling-2-small.svg) | ![high](assets/openrouter/high.svg) |
