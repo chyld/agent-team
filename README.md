@@ -22,6 +22,6 @@
 | 17 | opencode | `opencode` | `opencode-go/hy4-flash` | high |
 | 18 | opencode | `opencode` | `opencode-go/step-5` |  |
 | 19 | opencode | `opencode` | `opencode-go/kimi-k3.1-pro` | high |
-| 20 | openrouter | `opencode` | `openrouter/z-ai/glm-5.4` | high |
+| 20 | opencode | `opencode` | `opencode-go/glm-5.4` | high |
 | 21 | openrouter | `opencode` | `openrouter/amazon/ergo-1.0` | high |
 | 22 | openrouter | `opencode` | `openrouter/thinkingmachines/inkling-2-small` | high |
