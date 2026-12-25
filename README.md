@@ -6,7 +6,7 @@
 | 1 | alpha | `claude` | `claude-opus-5-6` | high |
 | 2 | alpha | `agy` | `gemini-4-neon` | high |
 | 3 | alpha | `codex` | `gpt-6.3-astra` | high |
-| 4 | gamma | `claude` | `claude-sonnet-5-5` | high |
+| 4 | gamma | `claude` | `claude-sonnet-5-6` | high |
 | 5 | gamma | `claude` | `claude-haiku-5-5` | high |
 | 6 | gamma | `codex` | `gpt-6.2-sol` | high |
 | 7 | gamma | `grok` | `grok-4.7` | high |
