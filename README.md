@@ -3,7 +3,7 @@
 | # | Level | Harness | Model | Reasoning |
 |---|---|---|---|---|
 | 0 | alpha | `claude` | `claude-fable-5-2` | high |
-| 1 | alpha | `claude` | `claude-opus-5-5` | high |
+| 1 | alpha | `claude` | `claude-opus-5-6` | high |
 | 2 | alpha | `agy` | `gemini-4-neon` | high |
 | 3 | alpha | `codex` | `gpt-6.3-astra` | high |
 | 4 | gamma | `claude` | `claude-sonnet-5-5` | high |
